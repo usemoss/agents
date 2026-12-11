@@ -50,13 +50,12 @@ session = AgentSession(
 )
 ```
 
-Credentials and sampling settings can also be passed as arguments:
+Credentials can also be passed as arguments:
 
 ```python
 llm = moss.LLM(
     project_id="your_project_id",
     project_key="your_project_key",
-    temperature=0.3,
 )
 ```
 
