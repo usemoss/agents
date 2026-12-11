@@ -9,9 +9,9 @@ this plugin connects an agent to its `moss/fastlane-1` model.
 `moss/fastlane-1` is Moss's own low-latency model. It runs on Moss GPUs and is the default for
 this plugin. Use it for tool calls and structured output.
 
-| Model | Context window | Input | Time to first token |
-| --- | --- | --- | --- |
-| `moss/fastlane-1` | 262,144 tokens | Text | Under 200 ms on supported fast-lane workloads |
+| Model | Time to first token |
+| --- | --- |
+| `moss/fastlane-1` | Under 200 ms on supported fast-lane workloads |
 
 See [Models](https://docs.moss.dev/docs/inference/models) for details and pricing.
 
@@ -71,14 +71,6 @@ same way as with any other LiveKit LLM.
 | `project_id` | `MOSS_PROJECT_ID` | Moss project ID. |
 | `project_key` | `MOSS_PROJECT_KEY` | Moss project key. |
 | `base_url` | `"https://inference.moss.dev/v1"` | Moss Inference endpoint. |
-| `temperature` | Not sent | Sampling temperature. |
-| `top_p` | Not sent | Nucleus sampling cutoff. |
-| `max_completion_tokens` | Not sent | Most tokens the reply can have. |
-| `tool_choice` | Not sent | Which tool the model may or must call. |
-| `parallel_tool_calls` | Not sent | Whether the model can call more than one tool at once. |
-
-An argument listed as "Not sent" is left out of the request until you set it, so the model's own
-default applies.
 
 ## Resources
 
